@@ -45,7 +45,7 @@ FC_HIDDEN       = 256
 FREEZE_BACKBONE = True   # Freeze backbone weights for the first phase of training
 
 # ── Training hyper-parameters ─────────────────────────────────────────────────
-EPOCHS          = 100
+EPOCHS          = 30
 BATCH_SIZE      = 2     # Keep small — each sample is SEQ_LEN frames stacked
 LEARNING_RATE   = 3e-4
 WEIGHT_DECAY    = 1e-4
